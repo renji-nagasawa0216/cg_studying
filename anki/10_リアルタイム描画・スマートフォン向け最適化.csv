@@ -43,3 +43,4 @@
 "準備済みの描画コードなどを再利用する保存機構","シェーダーキャッシュ"
 "骨とウェイトによる頂点変形をGPUで計算する方式","GPUスキニング（Graphics Processing Unit skinning）"
 "骨による頂点変形をCPU側で計算する方式","CPUスキニング（Central Processing Unit skinning）"
+"フレームが表示される時間間隔の規則性","フレームペーシング"

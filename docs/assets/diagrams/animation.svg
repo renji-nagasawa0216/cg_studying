@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 244" role="img" aria-label="Three sprite frames and three poses of one bone chain">
+  <title>Three sprite frames and three poses of one bone chain</title>
+  <rect width="560" height="244" fill="#152033"/>
+  <g fill="none" stroke="#526786" stroke-width="1">
+    <rect x="24" y="26" width="160" height="71"/><rect x="200" y="26" width="160" height="71"/><rect x="376" y="26" width="160" height="71"/>
+    <path d="M24 181H184M200 181H360M376 181H536"/>
+  </g>
+  <g fill="#73d8ee">
+    <path d="M51 52h103v22H51z"/>
+    <path d="M223 59h48l43-25 11 19-49 28h-53z"/>
+    <path d="M403 61h45l21-29 20 13-27 38h-59z"/>
+  </g>
+  <g fill="none" stroke="#ffd782" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 159h50l51 0m76 0h49l44-25m81 25h49l28-34"/>
+  </g>
+  <g fill="#ffd782">
+    <circle cx="102" cy="159" r="7"/><circle cx="278" cy="159" r="7"/><circle cx="452" cy="159" r="7"/>
+  </g>
+  <g fill="#f4f6fb" font-family="sans-serif" font-size="15" text-anchor="middle">
+    <text x="280" y="117">Sprite sheet: each pose has a separate image</text>
+    <text x="280" y="207">Rig: one skeleton, with different joint transforms</text>
+    <text x="280" y="230">Earlier → later</text>
+  </g>
+</svg>

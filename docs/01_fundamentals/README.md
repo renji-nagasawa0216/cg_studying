@@ -2,6 +2,7 @@
 
 - [画像・空間・描画順](space-and-images.md)
 - [解像度・色・合成](color-and-sampling.md)
+- [画像処理・標本化・量子化](image-processing.md)
 
 2.5D は複数の制作方式を指す呼称で、技術選定には使っている空間とデータを具体的に記述します。
 

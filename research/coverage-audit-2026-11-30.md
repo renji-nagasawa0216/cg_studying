@@ -25,19 +25,19 @@
 
 ## 追加教材
 
-- [画像処理・標本化・量子化](../docs/01_fundamentals/image-processing.md)
-- [形状表現・ソリッド・手続き型生成](../docs/02_modeling/shape-representations.md)
-- [キャラクターの共通化・パラメトリック制作](../docs/02_modeling/character-construction.md)
-- [リアルタイム描画方式・間接光・ボリューム](../docs/03_rendering/lighting-methods.md)
-- [エフェクト・コンポジット・レンダーパス](../docs/03_rendering/effects-and-passes.md)
-- [表情・リップシンク・二次運動](../docs/04_animation/facial-and-secondary.md)
-- [形状言語・文字・色による演出](../docs/05_art_direction/visual-language.md)
-- [DCC・派生素材・プロシージャルテクスチャ](../docs/06_asset_pipeline/asset-authoring.md)
-- [重心座標・乱数・ノイズ](../docs/07_game_math/interpolation-and-noise.md)
-- [インスタンス・ストリーミング・VFX](../docs/08_game_engine/instances-and-streaming.md)
-- [アクセシビリティ・バランス・導入](../docs/09_game_design/accessibility-and-balance.md)
-- [シェーダーコンパイル・GPU変形](../docs/10_optimization/shader-and-deformation-cost.md)
-- [中間出力による原因分析・品質の限界](../docs/11_visual_qa/render-diagnostics.md)
+- [画像処理・標本化・量子化](../docs/01_fundamentals.md)
+- [形状表現・ソリッド・手続き型生成](../docs/02_modeling.md)
+- [キャラクターの共通化・パラメトリック制作](../docs/02_modeling.md)
+- [リアルタイム描画方式・間接光・ボリューム](../docs/03_rendering.md)
+- [エフェクト・コンポジット・レンダーパス](../docs/03_rendering.md)
+- [表情・リップシンク・二次運動](../docs/04_animation.md)
+- [形状言語・文字・色による演出](../docs/05_art_direction.md)
+- [DCC・派生素材・プロシージャルテクスチャ](../docs/06_asset_pipeline.md)
+- [重心座標・乱数・ノイズ](../docs/07_game_math.md)
+- [インスタンス・ストリーミング・VFX](../docs/08_game_engine.md)
+- [アクセシビリティ・バランス・導入](../docs/09_game_design.md)
+- [シェーダーコンパイル・GPU変形](../docs/10_optimization.md)
+- [中間出力による原因分析・品質の限界](../docs/11_visual_qa.md)
 
 ## 根拠と限界
 

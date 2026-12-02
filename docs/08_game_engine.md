@@ -84,7 +84,7 @@ MoveSystem: Position と入力・速度を使って位置を更新する
 {
   "level":"classroom",
   "player":{"x":2.2,"y":3,"hp":100},
-  "flags":{"doorOpened":true,"keyObtained":false}
+  "flags":{"doorOpened":false,"keyObtained":false}
 }
 ~~~
 

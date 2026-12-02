@@ -58,6 +58,10 @@ BとCは両方ともDの入力です。Dの画像はゲーム全体の状態そ�
 
 この2Dのyと3Dのyは意味が違います。3Dの世界でも移動を床に制限できます。操作の自由度、素材の形、世界座標の次元、表示画像の次元を同一視しないでください。なお、2Dの人物画像の縦128画素は絵の寸法であり、3D人物の身長1.6mと同じ縮尺を意味しません。
 
+![2Dと3Dの世界、素材、描画結果の違い](assets/diagrams/2d-3d-data.svg)
+
+2D方式でも机の絵は立体らしく描けますが、世界の位置は2個の数値です。3D方式では机や人物の立体を任意の視点から計算できます。いずれも最終的な出力は2Dの画素配列です。
+
 ## 1.2 平面画像のデータ：ファイルと画素と色
 
 ここではA・B・D・Eで扱う平面画像を説明します。人物のゲーム世界での位置や立体形状を計算する話ではありません。
@@ -322,7 +326,6 @@ CG-ARTSの検定には歴史、撮影、入出力機器、知覚、知的財産�
 
 - [CG-ARTS CGエンジニア検定出題範囲（画像・カメラ・座標）](https://www.cgarts.or.jp/wp-content/uploads/2025/03/ce_testrange.pdf)
 - [CG-ARTS CG技術体験教材目次（画像と座標の項目）](https://www.cgarts.or.jp/v1/book/tmlist/cgexp/contents.html)
-- [PBRT 4th: Sampling Theory（標本化）](https://www.pbr-book.org/4ed/Sampling_and_Reconstruction/Sampling_Theory)
 - [PBRT 4th: Projective Camera Models（投影）](https://www.pbr-book.org/4ed/Cameras_and_Film/Projective_Camera_Models)
 
 [目次](README.md)
